@@ -1,0 +1,23 @@
+#contact {
+    background-color: #f8f9fa;
+    min-height: 100vh;
+    padding-top: 4rem;
+  }
+  
+  #contact h1 {
+    color: #2c3e50;
+    font-weight: 700;
+  }
+  
+  .contact-item {
+    transition: transform 0.2s;
+  }
+  
+  .contact-item:hover {
+    transform: translateX(5px);
+  }
+  
+  .card {
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  }

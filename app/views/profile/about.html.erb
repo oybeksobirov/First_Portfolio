@@ -1,0 +1,44 @@
+<body>
+<% content_for :body_id, "about-page" %>
+<section id="about" class="container py-5">
+  <div class="text-center mb-5">
+    <h1>About Me <i class="bi bi-person-circle"></i></h1>
+  </div>
+
+  <div class="row g-4 justify-content-center">
+    <!-- Card 1 -->
+    <div class="col-md-4">
+      <div class="card h-100">
+        <%= image_tag("Conn.jpg", class: "card-img-top", alt: "Connecticut College") %>
+        <div class="card-body">
+          <h5 class="card-title">At College</h5>
+          <p class="card-text">I'm currently studying Computer Science at Connecticut College, where I'm exploring my passion for technology.</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Card 2 -->
+    <div class="col-md-4">
+      <div class="card h-100">
+        <%= image_tag("Khiva.jpg", class: "card-img-top", alt: "Oybek Sobirov") %>
+        <div class="card-body">
+          <h5 class="card-title">My Background</h5>
+          <p class="card-text">Originally from Uzbekistan, I've embraced the challenges of being an international student in the US.</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Card 3 -->
+    <div class="col-md-4">
+      <div class="card h-100">
+        <%= image_tag("NL_fys.jpg", class: "card-img-top", alt: "Spring Semester") %>
+        <div class="card-body">
+          <h5 class="card-title">My Interests</h5>
+          <p class="card-text">When I am not coding, I enjoy exploring American culture and the beautiful New England seasons.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+</body>

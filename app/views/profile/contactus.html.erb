@@ -1,0 +1,50 @@
+<% content_for :stylesheets do %>
+    <%= stylesheet_link_tag 'contact' %>
+<% end %>
+
+<section id="contact" class="container py-5">
+  <!-- Header with Contact Me title and phone icon -->
+  <div class="text-center mb-5">
+    <h1>Contact Me <i class="bi bi-telephone"></i></h1>
+  </div>
+
+  <!-- Contact information cards -->
+  <div class="row justify-content-center">
+    <div class="col-md-8 col-lg-6">
+      <div class="card border-0 shadow-sm">
+        <div class="card-body p-4">
+          <!-- Instagram -->
+          <div class="d-flex align-items-center mb-4">
+            <i class="bi bi-instagram fs-3 me-3 text-danger"></i>
+            <div>
+              <h5 class="mb-0">Instagram</h5>
+              <a href="https://instagram.com/oybeksob1rov" class="text-decoration-none" target="_blank">
+                @oybeksob1rov
+              </a>
+            </div>
+          </div>
+
+          <!-- GitHub -->
+          <div class="d-flex align-items-center mb-4">
+            <i class="bi bi-github fs-3 me-3 text-dark"></i>
+            <div>
+              <h5 class="mb-0">GitHub</h5>
+              <a href="https://github.com/oybeksobirov" class="text-decoration-none" target="_blank">
+                github.com/oybeksobirov
+              </a>
+            </div>
+          </div>
+
+          <!-- Phone -->
+          <div class="d-flex align-items-center">
+            <i class="bi bi-phone fs-3 me-3 text-primary"></i>
+            <div>
+              <h5 class="mb-0">Phone</h5>
+              <p class="mb-0">+123-456-7890</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>

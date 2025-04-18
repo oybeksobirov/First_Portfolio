@@ -1,0 +1,19 @@
+<link rel="styl"
+<section id="home"> 
+	<div class="d-flex justify-content-center"> 
+	<div class="card" style="width: 20rem;">
+	<%= image_tag("Me_NL.JPG", class: "card-img-top", alt: "Profile photo") %>
+	<div class="card-body">
+		<h5 class="card-title text-center">Welcome to Oybek's Portfolio Web</h5>
+		<p class="card-text">A student in the class of 2028 from Uzbekistan.
+		Majoring in Computer Science and minoring in Arabic Studies.</p>
+		<a href="<%= about_path %>" class="btn btn-primary my-2">
+			<i class="bi bi-info-circle"></i> About Page
+		</a>
+
+		<a href="<%= contactus_path %>" class="btn btn-secondary my-2">
+			<i class="bi bi-person-rolodex"></i> Contact Me
+		</a>
+	</div>
+	</div>
+</section>
